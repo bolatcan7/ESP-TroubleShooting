@@ -1,0 +1,61 @@
+/* Override CSS - Force Manual Search Layout */
+.manual-search-content {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 2px !important;
+    padding: 1rem 0 !important;
+    max-width: 800px !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+}
+
+.manual-search-icon {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-shrink: 0 !important;
+    margin-right: 2px !important;
+}
+
+.manual-search-text {
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    flex: 1 !important;
+    text-align: left !important;
+    margin-right: 2px !important;
+}
+
+.manual-search-button {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-shrink: 0 !important;
+    margin-left: 0px !important;
+}
+
+.search-manually-btn {
+    background: var(--primary-color) !important;
+    color: var(--text-white) !important;
+    border: none !important;
+    padding: 16px 32px !important;
+    border-radius: 8px !important;
+    font-size: 1.1rem !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    flex-shrink: 0 !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.search-manually-btn:hover {
+    background: var(--primary-dark) !important;
+    transform: none !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15) !important;
+    border: none !important;
+    outline: none !important;
+    cursor: pointer !important;
+}

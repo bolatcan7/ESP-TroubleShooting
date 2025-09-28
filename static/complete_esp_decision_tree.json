@@ -1,0 +1,1664 @@
+{
+  "Unit (VSD-Switchboard) Condition": {
+    "Unit will not start": [
+      {
+        "POSSIBLE CAUSE": "1.1. Blown fuse or tripped breaker",
+        "CORRECTIVE ACTION": "Inspect and replace fuses or reset breaker"
+      },
+      {
+        "POSSIBLE CAUSE": "1.2. Incorrect wiring",
+        "CORRECTIVE ACTION": "Check motor and VSD wiring for proper phase alignment"
+      },
+      {
+        "POSSIBLE CAUSE": "1.3. Faulty power supply or low voltage",
+        "CORRECTIVE ACTION": "Check voltage at terminals, adjust supply or VSD settings"
+      },
+      {
+        "POSSIBLE CAUSE": "1.4. Faulty relay or switch",
+        "CORRECTIVE ACTION": "Test and replace relay or switch"
+      },
+      {
+        "POSSIBLE CAUSE": "1.5. Faulty VSD/controller",
+        "CORRECTIVE ACTION": "Test VSD, repair or replace as needed"
+      },
+      {
+        "POSSIBLE CAUSE": "1.6. Motor windings shorted to ground",
+        "CORRECTIVE ACTION": "Perform insulation resistance test on motor and cable"
+      },
+      {
+        "POSSIBLE CAUSE": "1.7. Seized motor/pump due to solids",
+        "CORRECTIVE ACTION": "Pull unit for inspection and cleaning/repair"
+      },
+      {
+        "POSSIBLE CAUSE": "1.8. Seized motor/pump due to scale deposition",
+        "CORRECTIVE ACTION": "Pull unit for inspection and chemical/mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "1.9. Broken shaft in equipment",
+        "CORRECTIVE ACTION": "Pull unit for repair and replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "2.1. Impeller jammed by debris",
+        "CORRECTIVE ACTION": "Pull unit to inspect and clear impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "2.2. Pump or motor seized",
+        "CORRECTIVE ACTION": "Pull and repair or replace the unit"
+      },
+      {
+        "POSSIBLE CAUSE": "2.3. High fluid viscosity or specific gravity",
+        "CORRECTIVE ACTION": "Re-evaluate pump design for fluid properties"
+      },
+      {
+        "POSSIBLE CAUSE": "2.4. Power cable shorted or pinched",
+        "CORRECTIVE ACTION": "Pull and replace cable"
+      },
+      {
+        "POSSIBLE CAUSE": "2.5. Stator winding failure",
+        "CORRECTIVE ACTION": "Pull unit for motor replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "2.6. Broken rotor bar in motor",
+        "CORRECTIVE ACTION": "Perform motor current analysis to confirm, pull for repair"
+      },
+      {
+        "POSSIBLE CAUSE": "2.7. Tight bearings",
+        "CORRECTIVE ACTION": "Pull unit to inspect and replace bearings"
+      },
+      {
+        "POSSIBLE CAUSE": "3.1. Low voltage supply",
+        "CORRECTIVE ACTION": "Test voltage supply, check transformer tap settings"
+      },
+      {
+        "POSSIBLE CAUSE": "3.2. Loose connections in power cables",
+        "CORRECTIVE ACTION": "Check and tighten all power connections"
+      },
+      {
+        "POSSIBLE CAUSE": "3.3. Faulty ammeter or current sensor",
+        "CORRECTIVE ACTION": "Calibrate or replace sensor"
+      },
+      {
+        "POSSIBLE CAUSE": "4.1. Intermittent short circuit",
+        "CORRECTIVE ACTION": "Perform diagnostics on cable insulation, pull for inspection"
+      },
+      {
+        "POSSIBLE CAUSE": "4.2. Power supply instability",
+        "CORRECTIVE ACTION": "Check for utility voltage fluctuations or internal source issues"
+      },
+      {
+        "POSSIBLE CAUSE": "4.3. Foreign material touching discharge electrodes",
+        "CORRECTIVE ACTION": "Pull unit to clear obstruction"
+      }
+    ],
+    "UNIT_IS_SHUTTING_DOWN": [
+      {
+        "POSSIBLE CAUSE": "5.1. Gas locked",
+        "CORRECTIVE ACTION": "Check pump design and lower unit if possible"
+      },
+      {
+        "POSSIBLE CAUSE": "5.2. Gas locked - Multiphase flow issue",
+        "CORRECTIVE ACTION": "Reduce pump speed or install a gas separator"
+      },
+      {
+        "POSSIBLE CAUSE": "5.3. Gas locked - Severe condition",
+        "CORRECTIVE ACTION": "Shut down and vent gas; reassess operating parameters"
+      },
+      {
+        "POSSIBLE CAUSE": "5.4. Tubing leak",
+        "CORRECTIVE ACTION": "Pull and replace tubing"
+      },
+      {
+        "POSSIBLE CAUSE": "5.5. Broken shaft in equipment",
+        "CORRECTIVE ACTION": "Pull unit for repair"
+      },
+      {
+        "POSSIBLE CAUSE": "5.6. Pump-off condition",
+        "CORRECTIVE ACTION": "Reduce pump speed or implement a cycling schedule"
+      },
+      {
+        "POSSIBLE CAUSE": "5.7. Low fluid level in well",
+        "CORRECTIVE ACTION": "Restrict flow to allow well to replenish, or lower pump setting depth"
+      },
+      {
+        "POSSIBLE CAUSE": "5.8. Suction side leak",
+        "CORRECTIVE ACTION": "Repair leak in suction pipe"
+      },
+      {
+        "POSSIBLE CAUSE": "6.1. High fluid viscosity or specific gravity",
+        "CORRECTIVE ACTION": "Re-evaluate pump design or reduce pump speed"
+      },
+      {
+        "POSSIBLE CAUSE": "6.2. High discharge pressure (e.g., dead head)",
+        "CORRECTIVE ACTION": "Open discharge valve or check for downstream obstruction"
+      },
+      {
+        "POSSIBLE CAUSE": "6.3. Impeller clogged or jammed",
+        "CORRECTIVE ACTION": "Pull unit to inspect and clean impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "6.4. Solids production (sand, silt)",
+        "CORRECTIVE ACTION": "Pull unit, clean, and install a sand filter or shroud"
+      },
+      {
+        "POSSIBLE CAUSE": "6.5. High motor temperature (lack of cooling)",
+        "CORRECTIVE ACTION": "Check fluid flow past motor, reduce run time, or increase flow"
+      },
+      {
+        "POSSIBLE CAUSE": "6.6. Electrical overload due to VSD issues",
+        "CORRECTIVE ACTION": "Check for VSD power quality issues, add filters"
+      },
+      {
+        "POSSIBLE CAUSE": "6.7. Bearing failure",
+        "CORRECTIVE ACTION": "Pull unit to replace worn bearings"
+      },
+      {
+        "POSSIBLE CAUSE": "6.8. Motor winding failure or short circuit",
+        "CORRECTIVE ACTION": "Pull unit for motor replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "6.9. Corrosion or scale buildup",
+        "CORRECTIVE ACTION": "Pull unit for inspection and chemical/mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "6.10. Vented gas pocket",
+        "CORRECTIVE ACTION": "Run system in PID mode to stabilize pressure, or vent gas"
+      }
+    ],
+    "UNIT_IS_RUNNING": [
+      {
+        "POSSIBLE CAUSE": "8.1. Worn impellers/diffusers",
+        "CORRECTIVE ACTION": "Pull unit for repair/replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "8.2. Excessive solids production",
+        "CORRECTIVE ACTION": "Install a filter or reduce production rate"
+      },
+      {
+        "POSSIBLE CAUSE": "8.3. Scaling on pump internals",
+        "CORRECTIVE ACTION": "Pull unit for chemical or mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "8.4. High ambient fluid temperature",
+        "CORRECTIVE ACTION": "Adjust VSD parameters to reduce motor load, re-rate motor"
+      },
+      {
+        "POSSIBLE CAUSE": "8.5. Tubing leak causing backflow",
+        "CORRECTIVE ACTION": "Pull and replace tubing or inspect connections"
+      },
+      {
+        "POSSIBLE CAUSE": "8.6. High vibration (bearing failure, unbalance)",
+        "CORRECTIVE ACTION": "Pull and inspect bearings, balance impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "8.7. Poor motor cooling (low fluid velocity)",
+        "CORRECTIVE ACTION": "Adjust pump speed or casing size to improve flow past motor"
+      },
+      {
+        "POSSIBLE CAUSE": "8.8. VSD output power quality issues",
+        "CORRECTIVE ACTION": "Install harmonic filters, check VSD settings"
+      },
+      {
+        "POSSIBLE CAUSE": "8.9. Overloaded by viscous fluids",
+        "CORRECTIVE ACTION": "Reduce pump speed or consider different pump design"
+      },
+      {
+        "POSSIBLE CAUSE": "8.10. High friction from internal corrosion",
+        "CORRECTIVE ACTION": "Pull unit to inspect for corrosion, inject corrosion inhibitors"
+      },
+      {
+        "POSSIBLE CAUSE": "9.1. Pump operating at higher efficiency point",
+        "CORRECTIVE ACTION": "No action, this is optimal operation"
+      },
+      {
+        "POSSIBLE CAUSE": "9.2. Well pressure increasing",
+        "CORRECTIVE ACTION": "Adjust VSD to maintain optimal flow and pressure"
+      },
+      {
+        "POSSIBLE CAUSE": "9.3. Fluid specific gravity is lower than design",
+        "CORRECTIVE ACTION": "No action, system is operating with less load"
+      },
+      {
+        "POSSIBLE CAUSE": "10.1. Gas slugging",
+        "CORRECTIVE ACTION": "Reduce pump speed, or install gas separator"
+      },
+      {
+        "POSSIBLE CAUSE": "10.2. Frequent cycling (e.g., pump-off)",
+        "CORRECTIVE ACTION": "Implement PID control on VSD to stabilize operation"
+      },
+      {
+        "POSSIBLE CAUSE": "10.3. Cavitation",
+        "CORRECTIVE ACTION": "Check for air leaks in suction line, or insufficient fluid head"
+      },
+      {
+        "POSSIBLE CAUSE": "10.4. VSD control instability",
+        "CORRECTIVE ACTION": "Tune VSD PID control loop or check for faulty components"
+      }
+    ]
+  },
+  "FLOW RATE": {
+    "No Flow Rate": [
+      {
+        "POSSIBLE CAUSE": "1.1. Blown fuse or tripped breaker",
+        "CORRECTIVE ACTION": "Inspect and replace fuses or reset breaker"
+      },
+      {
+        "POSSIBLE CAUSE": "1.2. Incorrect wiring",
+        "CORRECTIVE ACTION": "Check motor and VSD wiring for proper phase alignment"
+      },
+      {
+        "POSSIBLE CAUSE": "1.3. Faulty power supply or low voltage",
+        "CORRECTIVE ACTION": "Check voltage at terminals, adjust supply or VSD settings"
+      },
+      {
+        "POSSIBLE CAUSE": "1.4. Faulty relay or switch",
+        "CORRECTIVE ACTION": "Test and replace relay or switch"
+      },
+      {
+        "POSSIBLE CAUSE": "1.5. Faulty VSD/controller",
+        "CORRECTIVE ACTION": "Test VSD, repair or replace as needed"
+      },
+      {
+        "POSSIBLE CAUSE": "1.6. Motor windings shorted to ground",
+        "CORRECTIVE ACTION": "Perform insulation resistance test on motor and cable"
+      },
+      {
+        "POSSIBLE CAUSE": "1.7. Seized motor/pump due to solids",
+        "CORRECTIVE ACTION": "Pull unit for inspection and cleaning/repair"
+      },
+      {
+        "POSSIBLE CAUSE": "1.8. Seized motor/pump due to scale deposition",
+        "CORRECTIVE ACTION": "Pull unit for inspection and chemical/mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "1.9. Broken shaft in equipment",
+        "CORRECTIVE ACTION": "Pull unit for repair and replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "5.3. Gas locked - Severe condition",
+        "CORRECTIVE ACTION": "Shut down and vent gas; reassess operating parameters"
+      },
+      {
+        "POSSIBLE CAUSE": "5.5. Broken shaft in equipment",
+        "CORRECTIVE ACTION": "Pull unit for repair"
+      }
+    ],
+    "LOW": [
+      {
+        "POSSIBLE CAUSE": "2.1. Impeller jammed by debris",
+        "CORRECTIVE ACTION": "Pull unit to inspect and clear impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "2.2. Pump or motor seized",
+        "CORRECTIVE ACTION": "Pull and repair or replace the unit"
+      },
+      {
+        "POSSIBLE CAUSE": "2.3. High fluid viscosity or specific gravity",
+        "CORRECTIVE ACTION": "Re-evaluate pump design for fluid properties"
+      },
+      {
+        "POSSIBLE CAUSE": "2.4. Power cable shorted or pinched",
+        "CORRECTIVE ACTION": "Pull and replace cable"
+      },
+      {
+        "POSSIBLE CAUSE": "2.5. Stator winding failure",
+        "CORRECTIVE ACTION": "Pull unit for motor replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "2.6. Broken rotor bar in motor",
+        "CORRECTIVE ACTION": "Perform motor current analysis to confirm, pull for repair"
+      },
+      {
+        "POSSIBLE CAUSE": "2.7. Tight bearings",
+        "CORRECTIVE ACTION": "Pull unit to inspect and replace bearings"
+      },
+      {
+        "POSSIBLE CAUSE": "3.1. Low voltage supply",
+        "CORRECTIVE ACTION": "Test voltage supply, check transformer tap settings"
+      },
+      {
+        "POSSIBLE CAUSE": "3.2. Loose connections in power cables",
+        "CORRECTIVE ACTION": "Check and tighten all power connections"
+      },
+      {
+        "POSSIBLE CAUSE": "3.3. Faulty ammeter or current sensor",
+        "CORRECTIVE ACTION": "Calibrate or replace sensor"
+      },
+      {
+        "POSSIBLE CAUSE": "4.1. Intermittent short circuit",
+        "CORRECTIVE ACTION": "Perform diagnostics on cable insulation, pull for inspection"
+      },
+      {
+        "POSSIBLE CAUSE": "4.2. Power supply instability",
+        "CORRECTIVE ACTION": "Check for utility voltage fluctuations or internal source issues"
+      },
+      {
+        "POSSIBLE CAUSE": "4.3. Foreign material touching discharge electrodes",
+        "CORRECTIVE ACTION": "Pull unit to clear obstruction"
+      },
+      {
+        "POSSIBLE CAUSE": "5.1. Gas locked",
+        "CORRECTIVE ACTION": "Check pump design and lower unit if possible"
+      },
+      {
+        "POSSIBLE CAUSE": "5.2. Gas locked - Multiphase flow issue",
+        "CORRECTIVE ACTION": "Reduce pump speed or install a gas separator"
+      },
+      {
+        "POSSIBLE CAUSE": "5.4. Tubing leak",
+        "CORRECTIVE ACTION": "Pull and replace tubing"
+      },
+      {
+        "POSSIBLE CAUSE": "5.6. Pump-off condition",
+        "CORRECTIVE ACTION": "Reduce pump speed or implement a cycling schedule"
+      },
+      {
+        "POSSIBLE CAUSE": "5.7. Low fluid level in well",
+        "CORRECTIVE ACTION": "Restrict flow to allow well to replenish, or lower pump setting depth"
+      },
+      {
+        "POSSIBLE CAUSE": "5.8. Suction side leak",
+        "CORRECTIVE ACTION": "Repair leak in suction pipe"
+      },
+      {
+        "POSSIBLE CAUSE": "8.1. Worn impellers/diffusers",
+        "CORRECTIVE ACTION": "Pull unit for repair/replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "8.2. Excessive solids production",
+        "CORRECTIVE ACTION": "Install a filter or reduce production rate"
+      },
+      {
+        "POSSIBLE CAUSE": "8.3. Scaling on pump internals",
+        "CORRECTIVE ACTION": "Pull unit for chemical or mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "8.4. High ambient fluid temperature",
+        "CORRECTIVE ACTION": "Adjust VSD parameters to reduce motor load, re-rate motor"
+      },
+      {
+        "POSSIBLE CAUSE": "8.5. Tubing leak causing backflow",
+        "CORRECTIVE ACTION": "Pull and replace tubing or inspect connections"
+      },
+      {
+        "POSSIBLE CAUSE": "8.6. High vibration (bearing failure, unbalance)",
+        "CORRECTIVE ACTION": "Pull and inspect bearings, balance impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "8.7. Poor motor cooling (low fluid velocity)",
+        "CORRECTIVE ACTION": "Adjust pump speed or casing size to improve flow past motor"
+      },
+      {
+        "POSSIBLE CAUSE": "8.8. VSD output power quality issues",
+        "CORRECTIVE ACTION": "Install harmonic filters, check VSD settings"
+      },
+      {
+        "POSSIBLE CAUSE": "8.9. Overloaded by viscous fluids",
+        "CORRECTIVE ACTION": "Reduce pump speed or consider different pump design"
+      },
+      {
+        "POSSIBLE CAUSE": "8.10. High friction from internal corrosion",
+        "CORRECTIVE ACTION": "Pull unit to inspect for corrosion, inject corrosion inhibitors"
+      }
+    ],
+    "NORMAL": [
+      {
+        "POSSIBLE CAUSE": "6.1. High fluid viscosity or specific gravity",
+        "CORRECTIVE ACTION": "Re-evaluate pump design or reduce pump speed"
+      },
+      {
+        "POSSIBLE CAUSE": "6.5. High motor temperature (lack of cooling)",
+        "CORRECTIVE ACTION": "Check fluid flow past motor, reduce run time, or increase flow"
+      },
+      {
+        "POSSIBLE CAUSE": "6.6. Electrical overload due to VSD issues",
+        "CORRECTIVE ACTION": "Check for VSD power quality issues, add filters"
+      },
+      {
+        "POSSIBLE CAUSE": "6.7. Bearing failure",
+        "CORRECTIVE ACTION": "Pull unit to replace worn bearings"
+      },
+      {
+        "POSSIBLE CAUSE": "6.8. Motor winding failure or short circuit",
+        "CORRECTIVE ACTION": "Pull unit for motor replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "6.9. Corrosion or scale buildup",
+        "CORRECTIVE ACTION": "Pull unit for inspection and chemical/mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "6.10. Vented gas pocket",
+        "CORRECTIVE ACTION": "Run system in PID mode to stabilize pressure, or vent gas"
+      },
+      {
+        "POSSIBLE CAUSE": "9.1. Pump operating at higher efficiency point",
+        "CORRECTIVE ACTION": "No action, this is optimal operation"
+      },
+      {
+        "POSSIBLE CAUSE": "9.2. Well pressure increasing",
+        "CORRECTIVE ACTION": "Adjust VSD to maintain optimal flow and pressure"
+      },
+      {
+        "POSSIBLE CAUSE": "9.3. Fluid specific gravity is lower than design",
+        "CORRECTIVE ACTION": "No action, system is operating with less load"
+      }
+    ],
+    "HIGH": [
+      {
+        "POSSIBLE CAUSE": "6.2. High discharge pressure (e.g., dead head)",
+        "CORRECTIVE ACTION": "Open discharge valve or check for downstream obstruction"
+      },
+      {
+        "POSSIBLE CAUSE": "6.3. Impeller clogged or jammed",
+        "CORRECTIVE ACTION": "Pull unit to inspect and clean impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "6.4. Solids production (sand, silt)",
+        "CORRECTIVE ACTION": "Pull unit, clean, and install a sand filter or shroud"
+      },
+      {
+        "POSSIBLE CAUSE": "10.1. Gas slugging",
+        "CORRECTIVE ACTION": "Reduce pump speed, or install gas separator"
+      },
+      {
+        "POSSIBLE CAUSE": "10.2. Frequent cycling (e.g., pump-off)",
+        "CORRECTIVE ACTION": "Implement PID control on VSD to stabilize operation"
+      },
+      {
+        "POSSIBLE CAUSE": "10.3. Cavitation",
+        "CORRECTIVE ACTION": "Check for air leaks in suction line, or insufficient fluid head"
+      },
+      {
+        "POSSIBLE CAUSE": "10.4. VSD control instability",
+        "CORRECTIVE ACTION": "Tune VSD PID control loop or check for faulty components"
+      }
+    ]
+  },
+  "WELLHEAD PRESSURE": {
+    "LOW": [
+      {
+        "POSSIBLE CAUSE": "1.1. Blown fuse or tripped breaker",
+        "CORRECTIVE ACTION": "Inspect and replace fuses or reset breaker"
+      },
+      {
+        "POSSIBLE CAUSE": "1.2. Incorrect wiring",
+        "CORRECTIVE ACTION": "Check motor and VSD wiring for proper phase alignment"
+      },
+      {
+        "POSSIBLE CAUSE": "1.3. Faulty power supply or low voltage",
+        "CORRECTIVE ACTION": "Check voltage at terminals, adjust supply or VSD settings"
+      },
+      {
+        "POSSIBLE CAUSE": "1.4. Faulty relay or switch",
+        "CORRECTIVE ACTION": "Test and replace relay or switch"
+      },
+      {
+        "POSSIBLE CAUSE": "1.5. Faulty VSD/controller",
+        "CORRECTIVE ACTION": "Test VSD, repair or replace as needed"
+      },
+      {
+        "POSSIBLE CAUSE": "1.6. Motor windings shorted to ground",
+        "CORRECTIVE ACTION": "Perform insulation resistance test on motor and cable"
+      },
+      {
+        "POSSIBLE CAUSE": "1.7. Seized motor/pump due to solids",
+        "CORRECTIVE ACTION": "Pull unit for inspection and cleaning/repair"
+      },
+      {
+        "POSSIBLE CAUSE": "1.8. Seized motor/pump due to scale deposition",
+        "CORRECTIVE ACTION": "Pull unit for inspection and chemical/mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "1.9. Broken shaft in equipment",
+        "CORRECTIVE ACTION": "Pull unit for repair and replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "2.1. Impeller jammed by debris",
+        "CORRECTIVE ACTION": "Pull unit to inspect and clear impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "2.2. Pump or motor seized",
+        "CORRECTIVE ACTION": "Pull and repair or replace the unit"
+      },
+      {
+        "POSSIBLE CAUSE": "2.3. High fluid viscosity or specific gravity",
+        "CORRECTIVE ACTION": "Re-evaluate pump design for fluid properties"
+      },
+      {
+        "POSSIBLE CAUSE": "2.4. Power cable shorted or pinched",
+        "CORRECTIVE ACTION": "Pull and replace cable"
+      },
+      {
+        "POSSIBLE CAUSE": "2.5. Stator winding failure",
+        "CORRECTIVE ACTION": "Pull unit for motor replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "2.6. Broken rotor bar in motor",
+        "CORRECTIVE ACTION": "Perform motor current analysis to confirm, pull for repair"
+      },
+      {
+        "POSSIBLE CAUSE": "2.7. Tight bearings",
+        "CORRECTIVE ACTION": "Pull unit to inspect and replace bearings"
+      },
+      {
+        "POSSIBLE CAUSE": "3.1. Low voltage supply",
+        "CORRECTIVE ACTION": "Test voltage supply, check transformer tap settings"
+      },
+      {
+        "POSSIBLE CAUSE": "3.2. Loose connections in power cables",
+        "CORRECTIVE ACTION": "Check and tighten all power connections"
+      },
+      {
+        "POSSIBLE CAUSE": "3.3. Faulty ammeter or current sensor",
+        "CORRECTIVE ACTION": "Calibrate or replace sensor"
+      },
+      {
+        "POSSIBLE CAUSE": "4.1. Intermittent short circuit",
+        "CORRECTIVE ACTION": "Perform diagnostics on cable insulation, pull for inspection"
+      },
+      {
+        "POSSIBLE CAUSE": "4.2. Power supply instability",
+        "CORRECTIVE ACTION": "Check for utility voltage fluctuations or internal source issues"
+      },
+      {
+        "POSSIBLE CAUSE": "4.3. Foreign material touching discharge electrodes",
+        "CORRECTIVE ACTION": "Pull unit to clear obstruction"
+      },
+      {
+        "POSSIBLE CAUSE": "5.1. Gas locked",
+        "CORRECTIVE ACTION": "Check pump design and lower unit if possible"
+      },
+      {
+        "POSSIBLE CAUSE": "5.2. Gas locked - Multiphase flow issue",
+        "CORRECTIVE ACTION": "Reduce pump speed or install a gas separator"
+      },
+      {
+        "POSSIBLE CAUSE": "5.3. Gas locked - Severe condition",
+        "CORRECTIVE ACTION": "Shut down and vent gas; reassess operating parameters"
+      },
+      {
+        "POSSIBLE CAUSE": "5.4. Tubing leak",
+        "CORRECTIVE ACTION": "Pull and replace tubing"
+      },
+      {
+        "POSSIBLE CAUSE": "5.5. Broken shaft in equipment",
+        "CORRECTIVE ACTION": "Pull unit for repair"
+      },
+      {
+        "POSSIBLE CAUSE": "5.6. Pump-off condition",
+        "CORRECTIVE ACTION": "Reduce pump speed or implement a cycling schedule"
+      },
+      {
+        "POSSIBLE CAUSE": "5.7. Low fluid level in well",
+        "CORRECTIVE ACTION": "Restrict flow to allow well to replenish, or lower pump setting depth"
+      },
+      {
+        "POSSIBLE CAUSE": "5.8. Suction side leak",
+        "CORRECTIVE ACTION": "Repair leak in suction pipe"
+      },
+      {
+        "POSSIBLE CAUSE": "8.1. Worn impellers/diffusers",
+        "CORRECTIVE ACTION": "Pull unit for repair/replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "8.2. Excessive solids production",
+        "CORRECTIVE ACTION": "Install a filter or reduce production rate"
+      },
+      {
+        "POSSIBLE CAUSE": "8.3. Scaling on pump internals",
+        "CORRECTIVE ACTION": "Pull unit for chemical or mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "8.4. High ambient fluid temperature",
+        "CORRECTIVE ACTION": "Adjust VSD parameters to reduce motor load, re-rate motor"
+      },
+      {
+        "POSSIBLE CAUSE": "8.5. Tubing leak causing backflow",
+        "CORRECTIVE ACTION": "Pull and replace tubing or inspect connections"
+      },
+      {
+        "POSSIBLE CAUSE": "8.6. High vibration (bearing failure, unbalance)",
+        "CORRECTIVE ACTION": "Pull and inspect bearings, balance impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "8.7. Poor motor cooling (low fluid velocity)",
+        "CORRECTIVE ACTION": "Adjust pump speed or casing size to improve flow past motor"
+      },
+      {
+        "POSSIBLE CAUSE": "8.8. VSD output power quality issues",
+        "CORRECTIVE ACTION": "Install harmonic filters, check VSD settings"
+      },
+      {
+        "POSSIBLE CAUSE": "8.9. Overloaded by viscous fluids",
+        "CORRECTIVE ACTION": "Reduce pump speed or consider different pump design"
+      },
+      {
+        "POSSIBLE CAUSE": "8.10. High friction from internal corrosion",
+        "CORRECTIVE ACTION": "Pull unit to inspect for corrosion, inject corrosion inhibitors"
+      }
+    ],
+    "NORMAL": [
+      {
+        "POSSIBLE CAUSE": "6.1. High fluid viscosity or specific gravity",
+        "CORRECTIVE ACTION": "Re-evaluate pump design or reduce pump speed"
+      },
+      {
+        "POSSIBLE CAUSE": "6.5. High motor temperature (lack of cooling)",
+        "CORRECTIVE ACTION": "Check fluid flow past motor, reduce run time, or increase flow"
+      },
+      {
+        "POSSIBLE CAUSE": "6.6. Electrical overload due to VSD issues",
+        "CORRECTIVE ACTION": "Check for VSD power quality issues, add filters"
+      },
+      {
+        "POSSIBLE CAUSE": "6.7. Bearing failure",
+        "CORRECTIVE ACTION": "Pull unit to replace worn bearings"
+      },
+      {
+        "POSSIBLE CAUSE": "6.8. Motor winding failure or short circuit",
+        "CORRECTIVE ACTION": "Pull unit for motor replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "6.9. Corrosion or scale buildup",
+        "CORRECTIVE ACTION": "Pull unit for inspection and chemical/mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "6.10. Vented gas pocket",
+        "CORRECTIVE ACTION": "Run system in PID mode to stabilize pressure, or vent gas"
+      },
+      {
+        "POSSIBLE CAUSE": "9.1. Pump operating at higher efficiency point",
+        "CORRECTIVE ACTION": "No action, this is optimal operation"
+      },
+      {
+        "POSSIBLE CAUSE": "9.2. Well pressure increasing",
+        "CORRECTIVE ACTION": "Adjust VSD to maintain optimal flow and pressure"
+      },
+      {
+        "POSSIBLE CAUSE": "9.3. Fluid specific gravity is lower than design",
+        "CORRECTIVE ACTION": "No action, system is operating with less load"
+      }
+    ],
+    "HIGH": [
+      {
+        "POSSIBLE CAUSE": "6.2. High discharge pressure (e.g., dead head)",
+        "CORRECTIVE ACTION": "Open discharge valve or check for downstream obstruction"
+      },
+      {
+        "POSSIBLE CAUSE": "6.3. Impeller clogged or jammed",
+        "CORRECTIVE ACTION": "Pull unit to inspect and clean impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "6.4. Solids production (sand, silt)",
+        "CORRECTIVE ACTION": "Pull unit, clean, and install a sand filter or shroud"
+      },
+      {
+        "POSSIBLE CAUSE": "10.1. Gas slugging",
+        "CORRECTIVE ACTION": "Reduce pump speed, or install gas separator"
+      },
+      {
+        "POSSIBLE CAUSE": "10.2. Frequent cycling (e.g., pump-off)",
+        "CORRECTIVE ACTION": "Implement PID control on VSD to stabilize operation"
+      },
+      {
+        "POSSIBLE CAUSE": "10.3. Cavitation",
+        "CORRECTIVE ACTION": "Check for air leaks in suction line, or insufficient fluid head"
+      },
+      {
+        "POSSIBLE CAUSE": "10.4. VSD control instability",
+        "CORRECTIVE ACTION": "Tune VSD PID control loop or check for faulty components"
+      }
+    ]
+  },
+  "OPERATING CURRENT": {
+    "No output current": [
+      {
+        "POSSIBLE CAUSE": "1.1. Blown fuse or tripped breaker",
+        "CORRECTIVE ACTION": "Inspect and replace fuses or reset breaker"
+      },
+      {
+        "POSSIBLE CAUSE": "1.2. Incorrect wiring",
+        "CORRECTIVE ACTION": "Check motor and VSD wiring for proper phase alignment"
+      },
+      {
+        "POSSIBLE CAUSE": "1.3. Faulty power supply or low voltage",
+        "CORRECTIVE ACTION": "Check voltage at terminals, adjust supply or VSD settings"
+      },
+      {
+        "POSSIBLE CAUSE": "1.4. Faulty relay or switch",
+        "CORRECTIVE ACTION": "Test and replace relay or switch"
+      },
+      {
+        "POSSIBLE CAUSE": "1.5. Faulty VSD/controller",
+        "CORRECTIVE ACTION": "Test VSD, repair or replace as needed"
+      },
+      {
+        "POSSIBLE CAUSE": "1.6. Motor windings shorted to ground",
+        "CORRECTIVE ACTION": "Perform insulation resistance test on motor and cable"
+      },
+      {
+        "POSSIBLE CAUSE": "1.7. Seized motor/pump due to solids",
+        "CORRECTIVE ACTION": "Pull unit for inspection and cleaning/repair"
+      },
+      {
+        "POSSIBLE CAUSE": "1.8. Seized motor/pump due to scale deposition",
+        "CORRECTIVE ACTION": "Pull unit for inspection and chemical/mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "1.9. Broken shaft in equipment",
+        "CORRECTIVE ACTION": "Pull unit for repair and replacement"
+      }
+    ],
+    "HIGH": [
+      {
+        "POSSIBLE CAUSE": "2.1. Impeller jammed by debris",
+        "CORRECTIVE ACTION": "Pull unit to inspect and clear impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "2.2. Pump or motor seized",
+        "CORRECTIVE ACTION": "Pull and repair or replace the unit"
+      },
+      {
+        "POSSIBLE CAUSE": "2.3. High fluid viscosity or specific gravity",
+        "CORRECTIVE ACTION": "Re-evaluate pump design for fluid properties"
+      },
+      {
+        "POSSIBLE CAUSE": "2.4. Power cable shorted or pinched",
+        "CORRECTIVE ACTION": "Pull and replace cable"
+      },
+      {
+        "POSSIBLE CAUSE": "2.5. Stator winding failure",
+        "CORRECTIVE ACTION": "Pull unit for motor replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "2.6. Broken rotor bar in motor",
+        "CORRECTIVE ACTION": "Perform motor current analysis to confirm, pull for repair"
+      },
+      {
+        "POSSIBLE CAUSE": "2.7. Tight bearings",
+        "CORRECTIVE ACTION": "Pull unit to inspect and replace bearings"
+      },
+      {
+        "POSSIBLE CAUSE": "8.1. Worn impellers/diffusers",
+        "CORRECTIVE ACTION": "Pull unit for repair/replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "8.2. Excessive solids production",
+        "CORRECTIVE ACTION": "Install a filter or reduce production rate"
+      },
+      {
+        "POSSIBLE CAUSE": "8.3. Scaling on pump internals",
+        "CORRECTIVE ACTION": "Pull unit for chemical or mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "8.4. High ambient fluid temperature",
+        "CORRECTIVE ACTION": "Adjust VSD parameters to reduce motor load, re-rate motor"
+      },
+      {
+        "POSSIBLE CAUSE": "8.5. Tubing leak causing backflow",
+        "CORRECTIVE ACTION": "Pull and replace tubing or inspect connections"
+      },
+      {
+        "POSSIBLE CAUSE": "8.6. High vibration (bearing failure, unbalance)",
+        "CORRECTIVE ACTION": "Pull and inspect bearings, balance impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "8.7. Poor motor cooling (low fluid velocity)",
+        "CORRECTIVE ACTION": "Adjust pump speed or casing size to improve flow past motor"
+      },
+      {
+        "POSSIBLE CAUSE": "8.8. VSD output power quality issues",
+        "CORRECTIVE ACTION": "Install harmonic filters, check VSD settings"
+      },
+      {
+        "POSSIBLE CAUSE": "8.9. Overloaded by viscous fluids",
+        "CORRECTIVE ACTION": "Reduce pump speed or consider different pump design"
+      },
+      {
+        "POSSIBLE CAUSE": "8.10. High friction from internal corrosion",
+        "CORRECTIVE ACTION": "Pull unit to inspect for corrosion, inject corrosion inhibitors"
+      }
+    ],
+    "LOW": [
+      {
+        "POSSIBLE CAUSE": "3.1. Low voltage supply",
+        "CORRECTIVE ACTION": "Test voltage supply, check transformer tap settings"
+      },
+      {
+        "POSSIBLE CAUSE": "3.2. Loose connections in power cables",
+        "CORRECTIVE ACTION": "Check and tighten all power connections"
+      },
+      {
+        "POSSIBLE CAUSE": "3.3. Faulty ammeter or current sensor",
+        "CORRECTIVE ACTION": "Calibrate or replace sensor"
+      },
+      {
+        "POSSIBLE CAUSE": "9.1. Pump operating at higher efficiency point",
+        "CORRECTIVE ACTION": "No action, this is optimal operation"
+      },
+      {
+        "POSSIBLE CAUSE": "9.2. Well pressure increasing",
+        "CORRECTIVE ACTION": "Adjust VSD to maintain optimal flow and pressure"
+      },
+      {
+        "POSSIBLE CAUSE": "9.3. Fluid specific gravity is lower than design",
+        "CORRECTIVE ACTION": "No action, system is operating with less load"
+      }
+    ],
+    "4_ERRATIC_CURRENT": [
+      {
+        "POSSIBLE CAUSE": "4.1. Intermittent short circuit",
+        "CORRECTIVE ACTION": "Perform diagnostics on cable insulation, pull for inspection"
+      },
+      {
+        "POSSIBLE CAUSE": "4.2. Power supply instability",
+        "CORRECTIVE ACTION": "Check for utility voltage fluctuations or internal source issues"
+      },
+      {
+        "POSSIBLE CAUSE": "4.3. Foreign material touching discharge electrodes",
+        "CORRECTIVE ACTION": "Pull unit to clear obstruction"
+      },
+      {
+        "POSSIBLE CAUSE": "10.1. Gas slugging",
+        "CORRECTIVE ACTION": "Reduce pump speed, or install gas separator"
+      },
+      {
+        "POSSIBLE CAUSE": "10.2. Frequent cycling (e.g., pump-off)",
+        "CORRECTIVE ACTION": "Implement PID control on VSD to stabilize operation"
+      },
+      {
+        "POSSIBLE CAUSE": "10.3. Cavitation",
+        "CORRECTIVE ACTION": "Check for air leaks in suction line, or insufficient fluid head"
+      },
+      {
+        "POSSIBLE CAUSE": "10.4. VSD control instability",
+        "CORRECTIVE ACTION": "Tune VSD PID control loop or check for faulty components"
+      }
+    ],
+    "5_UNDERLOAD": [
+      {
+        "POSSIBLE CAUSE": "5.1. Gas locked",
+        "CORRECTIVE ACTION": "Check pump design and lower unit if possible"
+      },
+      {
+        "POSSIBLE CAUSE": "5.2. Gas locked - Multiphase flow issue",
+        "CORRECTIVE ACTION": "Reduce pump speed or install a gas separator"
+      },
+      {
+        "POSSIBLE CAUSE": "5.3. Gas locked - Severe condition",
+        "CORRECTIVE ACTION": "Shut down and vent gas; reassess operating parameters"
+      },
+      {
+        "POSSIBLE CAUSE": "5.4. Tubing leak",
+        "CORRECTIVE ACTION": "Pull and replace tubing"
+      },
+      {
+        "POSSIBLE CAUSE": "5.5. Broken shaft in equipment",
+        "CORRECTIVE ACTION": "Pull unit for repair"
+      },
+      {
+        "POSSIBLE CAUSE": "5.6. Pump-off condition",
+        "CORRECTIVE ACTION": "Reduce pump speed or implement a cycling schedule"
+      },
+      {
+        "POSSIBLE CAUSE": "5.7. Low fluid level in well",
+        "CORRECTIVE ACTION": "Restrict flow to allow well to replenish, or lower pump setting depth"
+      },
+      {
+        "POSSIBLE CAUSE": "5.8. Suction side leak",
+        "CORRECTIVE ACTION": "Repair leak in suction pipe"
+      }
+    ],
+    "6_OVERLOAD": [
+      {
+        "POSSIBLE CAUSE": "6.1. High fluid viscosity or specific gravity",
+        "CORRECTIVE ACTION": "Re-evaluate pump design or reduce pump speed"
+      },
+      {
+        "POSSIBLE CAUSE": "6.2. High discharge pressure (e.g., dead head)",
+        "CORRECTIVE ACTION": "Open discharge valve or check for downstream obstruction"
+      },
+      {
+        "POSSIBLE CAUSE": "6.3. Impeller clogged or jammed",
+        "CORRECTIVE ACTION": "Pull unit to inspect and clean impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "6.4. Solids production (sand, silt)",
+        "CORRECTIVE ACTION": "Pull unit, clean, and install a sand filter or shroud"
+      },
+      {
+        "POSSIBLE CAUSE": "6.5. High motor temperature (lack of cooling)",
+        "CORRECTIVE ACTION": "Check fluid flow past motor, reduce run time, or increase flow"
+      },
+      {
+        "POSSIBLE CAUSE": "6.6. Electrical overload due to VSD issues",
+        "CORRECTIVE ACTION": "Check for VSD power quality issues, add filters"
+      },
+      {
+        "POSSIBLE CAUSE": "6.7. Bearing failure",
+        "CORRECTIVE ACTION": "Pull unit to replace worn bearings"
+      },
+      {
+        "POSSIBLE CAUSE": "6.8. Motor winding failure or short circuit",
+        "CORRECTIVE ACTION": "Pull unit for motor replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "6.9. Corrosion or scale buildup",
+        "CORRECTIVE ACTION": "Pull unit for inspection and chemical/mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "6.10. Vented gas pocket",
+        "CORRECTIVE ACTION": "Run system in PID mode to stabilize pressure, or vent gas"
+      }
+    ]
+  },
+  "PUMP DISCHARGE PRESSURE": {
+    "No Pressure": [
+      {
+        "POSSIBLE CAUSE": "1.1. Blown fuse or tripped breaker",
+        "CORRECTIVE ACTION": "Inspect and replace fuses or reset breaker"
+      },
+      {
+        "POSSIBLE CAUSE": "1.2. Incorrect wiring",
+        "CORRECTIVE ACTION": "Check motor and VSD wiring for proper phase alignment"
+      },
+      {
+        "POSSIBLE CAUSE": "1.3. Faulty power supply or low voltage",
+        "CORRECTIVE ACTION": "Check voltage at terminals, adjust supply or VSD settings"
+      },
+      {
+        "POSSIBLE CAUSE": "1.4. Faulty relay or switch",
+        "CORRECTIVE ACTION": "Test and replace relay or switch"
+      },
+      {
+        "POSSIBLE CAUSE": "1.5. Faulty VSD/controller",
+        "CORRECTIVE ACTION": "Test VSD, repair or replace as needed"
+      },
+      {
+        "POSSIBLE CAUSE": "1.6. Motor windings shorted to ground",
+        "CORRECTIVE ACTION": "Perform insulation resistance test on motor and cable"
+      },
+      {
+        "POSSIBLE CAUSE": "1.7. Seized motor/pump due to solids",
+        "CORRECTIVE ACTION": "Pull unit for inspection and cleaning/repair"
+      },
+      {
+        "POSSIBLE CAUSE": "1.8. Seized motor/pump due to scale deposition",
+        "CORRECTIVE ACTION": "Pull unit for inspection and chemical/mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "1.9. Broken shaft in equipment",
+        "CORRECTIVE ACTION": "Pull unit for repair and replacement"
+      }
+    ],
+    "LOW": [
+      {
+        "POSSIBLE CAUSE": "2.1. Impeller jammed by debris",
+        "CORRECTIVE ACTION": "Pull unit to inspect and clear impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "2.2. Pump or motor seized",
+        "CORRECTIVE ACTION": "Pull and repair or replace the unit"
+      },
+      {
+        "POSSIBLE CAUSE": "2.3. High fluid viscosity or specific gravity",
+        "CORRECTIVE ACTION": "Re-evaluate pump design for fluid properties"
+      },
+      {
+        "POSSIBLE CAUSE": "2.4. Power cable shorted or pinched",
+        "CORRECTIVE ACTION": "Pull and replace cable"
+      },
+      {
+        "POSSIBLE CAUSE": "2.5. Stator winding failure",
+        "CORRECTIVE ACTION": "Pull unit for motor replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "2.6. Broken rotor bar in motor",
+        "CORRECTIVE ACTION": "Perform motor current analysis to confirm, pull for repair"
+      },
+      {
+        "POSSIBLE CAUSE": "2.7. Tight bearings",
+        "CORRECTIVE ACTION": "Pull unit to inspect and replace bearings"
+      },
+      {
+        "POSSIBLE CAUSE": "3.1. Low voltage supply",
+        "CORRECTIVE ACTION": "Test voltage supply, check transformer tap settings"
+      },
+      {
+        "POSSIBLE CAUSE": "3.2. Loose connections in power cables",
+        "CORRECTIVE ACTION": "Check and tighten all power connections"
+      },
+      {
+        "POSSIBLE CAUSE": "3.3. Faulty ammeter or current sensor",
+        "CORRECTIVE ACTION": "Calibrate or replace sensor"
+      },
+      {
+        "POSSIBLE CAUSE": "4.1. Intermittent short circuit",
+        "CORRECTIVE ACTION": "Perform diagnostics on cable insulation, pull for inspection"
+      },
+      {
+        "POSSIBLE CAUSE": "4.2. Power supply instability",
+        "CORRECTIVE ACTION": "Check for utility voltage fluctuations or internal source issues"
+      },
+      {
+        "POSSIBLE CAUSE": "4.3. Foreign material touching discharge electrodes",
+        "CORRECTIVE ACTION": "Pull unit to clear obstruction"
+      },
+      {
+        "POSSIBLE CAUSE": "5.1. Gas locked",
+        "CORRECTIVE ACTION": "Check pump design and lower unit if possible"
+      },
+      {
+        "POSSIBLE CAUSE": "5.2. Gas locked - Multiphase flow issue",
+        "CORRECTIVE ACTION": "Reduce pump speed or install a gas separator"
+      },
+      {
+        "POSSIBLE CAUSE": "5.3. Gas locked - Severe condition",
+        "CORRECTIVE ACTION": "Shut down and vent gas; reassess operating parameters"
+      },
+      {
+        "POSSIBLE CAUSE": "5.4. Tubing leak",
+        "CORRECTIVE ACTION": "Pull and replace tubing"
+      },
+      {
+        "POSSIBLE CAUSE": "5.5. Broken shaft in equipment",
+        "CORRECTIVE ACTION": "Pull unit for repair"
+      },
+      {
+        "POSSIBLE CAUSE": "5.6. Pump-off condition",
+        "CORRECTIVE ACTION": "Reduce pump speed or implement a cycling schedule"
+      },
+      {
+        "POSSIBLE CAUSE": "5.7. Low fluid level in well",
+        "CORRECTIVE ACTION": "Restrict flow to allow well to replenish, or lower pump setting depth"
+      },
+      {
+        "POSSIBLE CAUSE": "5.8. Suction side leak",
+        "CORRECTIVE ACTION": "Repair leak in suction pipe"
+      },
+      {
+        "POSSIBLE CAUSE": "8.1. Worn impellers/diffusers",
+        "CORRECTIVE ACTION": "Pull unit for repair/replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "8.2. Excessive solids production",
+        "CORRECTIVE ACTION": "Install a filter or reduce production rate"
+      },
+      {
+        "POSSIBLE CAUSE": "8.3. Scaling on pump internals",
+        "CORRECTIVE ACTION": "Pull unit for chemical or mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "8.4. High ambient fluid temperature",
+        "CORRECTIVE ACTION": "Adjust VSD parameters to reduce motor load, re-rate motor"
+      },
+      {
+        "POSSIBLE CAUSE": "8.5. Tubing leak causing backflow",
+        "CORRECTIVE ACTION": "Pull and replace tubing or inspect connections"
+      },
+      {
+        "POSSIBLE CAUSE": "8.6. High vibration (bearing failure, unbalance)",
+        "CORRECTIVE ACTION": "Pull and inspect bearings, balance impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "8.7. Poor motor cooling (low fluid velocity)",
+        "CORRECTIVE ACTION": "Adjust pump speed or casing size to improve flow past motor"
+      },
+      {
+        "POSSIBLE CAUSE": "8.8. VSD output power quality issues",
+        "CORRECTIVE ACTION": "Install harmonic filters, check VSD settings"
+      },
+      {
+        "POSSIBLE CAUSE": "8.9. Overloaded by viscous fluids",
+        "CORRECTIVE ACTION": "Reduce pump speed or consider different pump design"
+      },
+      {
+        "POSSIBLE CAUSE": "8.10. High friction from internal corrosion",
+        "CORRECTIVE ACTION": "Pull unit to inspect for corrosion, inject corrosion inhibitors"
+      }
+    ],
+    "NORMAL": [
+      {
+        "POSSIBLE CAUSE": "6.1. High fluid viscosity or specific gravity",
+        "CORRECTIVE ACTION": "Re-evaluate pump design or reduce pump speed"
+      },
+      {
+        "POSSIBLE CAUSE": "6.5. High motor temperature (lack of cooling)",
+        "CORRECTIVE ACTION": "Check fluid flow past motor, reduce run time, or increase flow"
+      },
+      {
+        "POSSIBLE CAUSE": "6.6. Electrical overload due to VSD issues",
+        "CORRECTIVE ACTION": "Check for VSD power quality issues, add filters"
+      },
+      {
+        "POSSIBLE CAUSE": "6.7. Bearing failure",
+        "CORRECTIVE ACTION": "Pull unit to replace worn bearings"
+      },
+      {
+        "POSSIBLE CAUSE": "6.8. Motor winding failure or short circuit",
+        "CORRECTIVE ACTION": "Pull unit for motor replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "6.9. Corrosion or scale buildup",
+        "CORRECTIVE ACTION": "Pull unit for inspection and chemical/mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "6.10. Vented gas pocket",
+        "CORRECTIVE ACTION": "Run system in PID mode to stabilize pressure, or vent gas"
+      },
+      {
+        "POSSIBLE CAUSE": "9.1. Pump operating at higher efficiency point",
+        "CORRECTIVE ACTION": "No action, this is optimal operation"
+      },
+      {
+        "POSSIBLE CAUSE": "9.2. Well pressure increasing",
+        "CORRECTIVE ACTION": "Adjust VSD to maintain optimal flow and pressure"
+      },
+      {
+        "POSSIBLE CAUSE": "9.3. Fluid specific gravity is lower than design",
+        "CORRECTIVE ACTION": "No action, system is operating with less load"
+      }
+    ],
+    "HIGH": [
+      {
+        "POSSIBLE CAUSE": "6.2. High discharge pressure (e.g., dead head)",
+        "CORRECTIVE ACTION": "Open discharge valve or check for downstream obstruction"
+      },
+      {
+        "POSSIBLE CAUSE": "6.3. Impeller clogged or jammed",
+        "CORRECTIVE ACTION": "Pull unit to inspect and clean impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "6.4. Solids production (sand, silt)",
+        "CORRECTIVE ACTION": "Pull unit, clean, and install a sand filter or shroud"
+      },
+      {
+        "POSSIBLE CAUSE": "10.1. Gas slugging",
+        "CORRECTIVE ACTION": "Reduce pump speed, or install gas separator"
+      },
+      {
+        "POSSIBLE CAUSE": "10.2. Frequent cycling (e.g., pump-off)",
+        "CORRECTIVE ACTION": "Implement PID control on VSD to stabilize operation"
+      },
+      {
+        "POSSIBLE CAUSE": "10.3. Cavitation",
+        "CORRECTIVE ACTION": "Check for air leaks in suction line, or insufficient fluid head"
+      },
+      {
+        "POSSIBLE CAUSE": "10.4. VSD control instability",
+        "CORRECTIVE ACTION": "Tune VSD PID control loop or check for faulty components"
+      }
+    ]
+  },
+  "PUMP INTAKE PRESSURE": {
+    "HIGH": [
+      {
+        "POSSIBLE CAUSE": "1.1. Blown fuse or tripped breaker",
+        "CORRECTIVE ACTION": "Inspect and replace fuses or reset breaker"
+      },
+      {
+        "POSSIBLE CAUSE": "1.2. Incorrect wiring",
+        "CORRECTIVE ACTION": "Check motor and VSD wiring for proper phase alignment"
+      },
+      {
+        "POSSIBLE CAUSE": "1.3. Faulty power supply or low voltage",
+        "CORRECTIVE ACTION": "Check voltage at terminals, adjust supply or VSD settings"
+      },
+      {
+        "POSSIBLE CAUSE": "1.4. Faulty relay or switch",
+        "CORRECTIVE ACTION": "Test and replace relay or switch"
+      },
+      {
+        "POSSIBLE CAUSE": "1.5. Faulty VSD/controller",
+        "CORRECTIVE ACTION": "Test VSD, repair or replace as needed"
+      },
+      {
+        "POSSIBLE CAUSE": "1.6. Motor windings shorted to ground",
+        "CORRECTIVE ACTION": "Perform insulation resistance test on motor and cable"
+      },
+      {
+        "POSSIBLE CAUSE": "1.7. Seized motor/pump due to solids",
+        "CORRECTIVE ACTION": "Pull unit for inspection and cleaning/repair"
+      },
+      {
+        "POSSIBLE CAUSE": "1.8. Seized motor/pump due to scale deposition",
+        "CORRECTIVE ACTION": "Pull unit for inspection and chemical/mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "1.9. Broken shaft in equipment",
+        "CORRECTIVE ACTION": "Pull unit for repair and replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "5.2. Gas locked - Multiphase flow issue",
+        "CORRECTIVE ACTION": "Reduce pump speed or install a gas separator"
+      },
+      {
+        "POSSIBLE CAUSE": "5.3. Gas locked - Severe condition",
+        "CORRECTIVE ACTION": "Shut down and vent gas; reassess operating parameters"
+      },
+      {
+        "POSSIBLE CAUSE": "5.4. Tubing leak",
+        "CORRECTIVE ACTION": "Pull and replace tubing"
+      },
+      {
+        "POSSIBLE CAUSE": "5.5. Broken shaft in equipment",
+        "CORRECTIVE ACTION": "Pull unit for repair"
+      },
+      {
+        "POSSIBLE CAUSE": "6.2. High discharge pressure (e.g., dead head)",
+        "CORRECTIVE ACTION": "Open discharge valve or check for downstream obstruction"
+      },
+      {
+        "POSSIBLE CAUSE": "6.3. Impeller clogged or jammed",
+        "CORRECTIVE ACTION": "Pull unit to inspect and clean impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "6.4. Solids production (sand, silt)",
+        "CORRECTIVE ACTION": "Pull unit, clean, and install a sand filter or shroud"
+      },
+      {
+        "POSSIBLE CAUSE": "10.1. Gas slugging",
+        "CORRECTIVE ACTION": "Reduce pump speed, or install gas separator"
+      },
+      {
+        "POSSIBLE CAUSE": "10.2. Frequent cycling (e.g., pump-off)",
+        "CORRECTIVE ACTION": "Implement PID control on VSD to stabilize operation"
+      },
+      {
+        "POSSIBLE CAUSE": "10.3. Cavitation",
+        "CORRECTIVE ACTION": "Check for air leaks in suction line, or insufficient fluid head"
+      },
+      {
+        "POSSIBLE CAUSE": "10.4. VSD control instability",
+        "CORRECTIVE ACTION": "Tune VSD PID control loop or check for faulty components"
+      }
+    ],
+    "LOW": [
+      {
+        "POSSIBLE CAUSE": "2.1. Impeller jammed by debris",
+        "CORRECTIVE ACTION": "Pull unit to inspect and clear impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "2.2. Pump or motor seized",
+        "CORRECTIVE ACTION": "Pull and repair or replace the unit"
+      },
+      {
+        "POSSIBLE CAUSE": "2.3. High fluid viscosity or specific gravity",
+        "CORRECTIVE ACTION": "Re-evaluate pump design for fluid properties"
+      },
+      {
+        "POSSIBLE CAUSE": "2.4. Power cable shorted or pinched",
+        "CORRECTIVE ACTION": "Pull and replace cable"
+      },
+      {
+        "POSSIBLE CAUSE": "2.5. Stator winding failure",
+        "CORRECTIVE ACTION": "Pull unit for motor replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "2.6. Broken rotor bar in motor",
+        "CORRECTIVE ACTION": "Perform motor current analysis to confirm, pull for repair"
+      },
+      {
+        "POSSIBLE CAUSE": "2.7. Tight bearings",
+        "CORRECTIVE ACTION": "Pull unit to inspect and replace bearings"
+      },
+      {
+        "POSSIBLE CAUSE": "3.1. Low voltage supply",
+        "CORRECTIVE ACTION": "Test voltage supply, check transformer tap settings"
+      },
+      {
+        "POSSIBLE CAUSE": "3.2. Loose connections in power cables",
+        "CORRECTIVE ACTION": "Check and tighten all power connections"
+      },
+      {
+        "POSSIBLE CAUSE": "3.3. Faulty ammeter or current sensor",
+        "CORRECTIVE ACTION": "Calibrate or replace sensor"
+      },
+      {
+        "POSSIBLE CAUSE": "4.1. Intermittent short circuit",
+        "CORRECTIVE ACTION": "Perform diagnostics on cable insulation, pull for inspection"
+      },
+      {
+        "POSSIBLE CAUSE": "4.2. Power supply instability",
+        "CORRECTIVE ACTION": "Check for utility voltage fluctuations or internal source issues"
+      },
+      {
+        "POSSIBLE CAUSE": "4.3. Foreign material touching discharge electrodes",
+        "CORRECTIVE ACTION": "Pull unit to clear obstruction"
+      },
+      {
+        "POSSIBLE CAUSE": "5.1. Gas locked",
+        "CORRECTIVE ACTION": "Check pump design and lower unit if possible"
+      },
+      {
+        "POSSIBLE CAUSE": "5.6. Pump-off condition",
+        "CORRECTIVE ACTION": "Reduce pump speed or implement a cycling schedule"
+      },
+      {
+        "POSSIBLE CAUSE": "5.7. Low fluid level in well",
+        "CORRECTIVE ACTION": "Restrict flow to allow well to replenish, or lower pump setting depth"
+      },
+      {
+        "POSSIBLE CAUSE": "5.8. Suction side leak",
+        "CORRECTIVE ACTION": "Repair leak in suction pipe"
+      },
+      {
+        "POSSIBLE CAUSE": "8.1. Worn impellers/diffusers",
+        "CORRECTIVE ACTION": "Pull unit for repair/replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "8.2. Excessive solids production",
+        "CORRECTIVE ACTION": "Install a filter or reduce production rate"
+      },
+      {
+        "POSSIBLE CAUSE": "8.3. Scaling on pump internals",
+        "CORRECTIVE ACTION": "Pull unit for chemical or mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "8.4. High ambient fluid temperature",
+        "CORRECTIVE ACTION": "Adjust VSD parameters to reduce motor load, re-rate motor"
+      },
+      {
+        "POSSIBLE CAUSE": "8.5. Tubing leak causing backflow",
+        "CORRECTIVE ACTION": "Pull and replace tubing or inspect connections"
+      },
+      {
+        "POSSIBLE CAUSE": "8.6. High vibration (bearing failure, unbalance)",
+        "CORRECTIVE ACTION": "Pull and inspect bearings, balance impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "8.7. Poor motor cooling (low fluid velocity)",
+        "CORRECTIVE ACTION": "Adjust pump speed or casing size to improve flow past motor"
+      },
+      {
+        "POSSIBLE CAUSE": "8.8. VSD output power quality issues",
+        "CORRECTIVE ACTION": "Install harmonic filters, check VSD settings"
+      },
+      {
+        "POSSIBLE CAUSE": "8.9. Overloaded by viscous fluids",
+        "CORRECTIVE ACTION": "Reduce pump speed or consider different pump design"
+      },
+      {
+        "POSSIBLE CAUSE": "8.10. High friction from internal corrosion",
+        "CORRECTIVE ACTION": "Pull unit to inspect for corrosion, inject corrosion inhibitors"
+      }
+    ],
+    "NORMAL": [
+      {
+        "POSSIBLE CAUSE": "6.1. High fluid viscosity or specific gravity",
+        "CORRECTIVE ACTION": "Re-evaluate pump design or reduce pump speed"
+      },
+      {
+        "POSSIBLE CAUSE": "6.5. High motor temperature (lack of cooling)",
+        "CORRECTIVE ACTION": "Check fluid flow past motor, reduce run time, or increase flow"
+      },
+      {
+        "POSSIBLE CAUSE": "6.6. Electrical overload due to VSD issues",
+        "CORRECTIVE ACTION": "Check for VSD power quality issues, add filters"
+      },
+      {
+        "POSSIBLE CAUSE": "6.7. Bearing failure",
+        "CORRECTIVE ACTION": "Pull unit to replace worn bearings"
+      },
+      {
+        "POSSIBLE CAUSE": "6.8. Motor winding failure or short circuit",
+        "CORRECTIVE ACTION": "Pull unit for motor replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "6.9. Corrosion or scale buildup",
+        "CORRECTIVE ACTION": "Pull unit for inspection and chemical/mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "6.10. Vented gas pocket",
+        "CORRECTIVE ACTION": "Run system in PID mode to stabilize pressure, or vent gas"
+      },
+      {
+        "POSSIBLE CAUSE": "9.1. Pump operating at higher efficiency point",
+        "CORRECTIVE ACTION": "No action, this is optimal operation"
+      },
+      {
+        "POSSIBLE CAUSE": "9.2. Well pressure increasing",
+        "CORRECTIVE ACTION": "Adjust VSD to maintain optimal flow and pressure"
+      },
+      {
+        "POSSIBLE CAUSE": "9.3. Fluid specific gravity is lower than design",
+        "CORRECTIVE ACTION": "No action, system is operating with less load"
+      }
+    ]
+  },
+  "MOTOR TEMPERATURE": {
+    "LOW": [
+      {
+        "POSSIBLE CAUSE": "1.1. Blown fuse or tripped breaker",
+        "CORRECTIVE ACTION": "Inspect and replace fuses or reset breaker"
+      },
+      {
+        "POSSIBLE CAUSE": "1.2. Incorrect wiring",
+        "CORRECTIVE ACTION": "Check motor and VSD wiring for proper phase alignment"
+      },
+      {
+        "POSSIBLE CAUSE": "1.3. Faulty power supply or low voltage",
+        "CORRECTIVE ACTION": "Check voltage at terminals, adjust supply or VSD settings"
+      },
+      {
+        "POSSIBLE CAUSE": "1.4. Faulty relay or switch",
+        "CORRECTIVE ACTION": "Test and replace relay or switch"
+      },
+      {
+        "POSSIBLE CAUSE": "1.5. Faulty VSD/controller",
+        "CORRECTIVE ACTION": "Test VSD, repair or replace as needed"
+      },
+      {
+        "POSSIBLE CAUSE": "1.6. Motor windings shorted to ground",
+        "CORRECTIVE ACTION": "Perform insulation resistance test on motor and cable"
+      },
+      {
+        "POSSIBLE CAUSE": "1.7. Seized motor/pump due to solids",
+        "CORRECTIVE ACTION": "Pull unit for inspection and cleaning/repair"
+      },
+      {
+        "POSSIBLE CAUSE": "1.8. Seized motor/pump due to scale deposition",
+        "CORRECTIVE ACTION": "Pull unit for inspection and chemical/mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "1.9. Broken shaft in equipment",
+        "CORRECTIVE ACTION": "Pull unit for repair and replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "2.1. Impeller jammed by debris",
+        "CORRECTIVE ACTION": "Pull unit to inspect and clear impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "2.2. Pump or motor seized",
+        "CORRECTIVE ACTION": "Pull and repair or replace the unit"
+      },
+      {
+        "POSSIBLE CAUSE": "2.3. High fluid viscosity or specific gravity",
+        "CORRECTIVE ACTION": "Re-evaluate pump design for fluid properties"
+      },
+      {
+        "POSSIBLE CAUSE": "2.4. Power cable shorted or pinched",
+        "CORRECTIVE ACTION": "Pull and replace cable"
+      },
+      {
+        "POSSIBLE CAUSE": "2.5. Stator winding failure",
+        "CORRECTIVE ACTION": "Pull unit for motor replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "2.6. Broken rotor bar in motor",
+        "CORRECTIVE ACTION": "Perform motor current analysis to confirm, pull for repair"
+      },
+      {
+        "POSSIBLE CAUSE": "2.7. Tight bearings",
+        "CORRECTIVE ACTION": "Pull unit to inspect and replace bearings"
+      },
+      {
+        "POSSIBLE CAUSE": "3.1. Low voltage supply",
+        "CORRECTIVE ACTION": "Test voltage supply, check transformer tap settings"
+      },
+      {
+        "POSSIBLE CAUSE": "3.2. Loose connections in power cables",
+        "CORRECTIVE ACTION": "Check and tighten all power connections"
+      },
+      {
+        "POSSIBLE CAUSE": "3.3. Faulty ammeter or current sensor",
+        "CORRECTIVE ACTION": "Calibrate or replace sensor"
+      },
+      {
+        "POSSIBLE CAUSE": "4.1. Intermittent short circuit",
+        "CORRECTIVE ACTION": "Perform diagnostics on cable insulation, pull for inspection"
+      },
+      {
+        "POSSIBLE CAUSE": "4.2. Power supply instability",
+        "CORRECTIVE ACTION": "Check for utility voltage fluctuations or internal source issues"
+      },
+      {
+        "POSSIBLE CAUSE": "4.3. Foreign material touching discharge electrodes",
+        "CORRECTIVE ACTION": "Pull unit to clear obstruction"
+      },
+      {
+        "POSSIBLE CAUSE": "5.1. Gas locked",
+        "CORRECTIVE ACTION": "Check pump design and lower unit if possible"
+      },
+      {
+        "POSSIBLE CAUSE": "5.6. Pump-off condition",
+        "CORRECTIVE ACTION": "Reduce pump speed or implement a cycling schedule"
+      },
+      {
+        "POSSIBLE CAUSE": "5.7. Low fluid level in well",
+        "CORRECTIVE ACTION": "Restrict flow to allow well to replenish, or lower pump setting depth"
+      },
+      {
+        "POSSIBLE CAUSE": "5.8. Suction side leak",
+        "CORRECTIVE ACTION": "Repair leak in suction pipe"
+      },
+      {
+        "POSSIBLE CAUSE": "8.1. Worn impellers/diffusers",
+        "CORRECTIVE ACTION": "Pull unit for repair/replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "8.2. Excessive solids production",
+        "CORRECTIVE ACTION": "Install a filter or reduce production rate"
+      },
+      {
+        "POSSIBLE CAUSE": "8.3. Scaling on pump internals",
+        "CORRECTIVE ACTION": "Pull unit for chemical or mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "8.5. Tubing leak causing backflow",
+        "CORRECTIVE ACTION": "Pull and replace tubing or inspect connections"
+      },
+      {
+        "POSSIBLE CAUSE": "8.6. High vibration (bearing failure, unbalance)",
+        "CORRECTIVE ACTION": "Pull and inspect bearings, balance impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "8.7. Poor motor cooling (low fluid velocity)",
+        "CORRECTIVE ACTION": "Adjust pump speed or casing size to improve flow past motor"
+      },
+      {
+        "POSSIBLE CAUSE": "8.8. VSD output power quality issues",
+        "CORRECTIVE ACTION": "Install harmonic filters, check VSD settings"
+      },
+      {
+        "POSSIBLE CAUSE": "8.9. Overloaded by viscous fluids",
+        "CORRECTIVE ACTION": "Reduce pump speed or consider different pump design"
+      },
+      {
+        "POSSIBLE CAUSE": "8.10. High friction from internal corrosion",
+        "CORRECTIVE ACTION": "Pull unit to inspect for corrosion, inject corrosion inhibitors"
+      }
+    ],
+    "HIGH": [
+      {
+        "POSSIBLE CAUSE": "5.2. Gas locked - Multiphase flow issue",
+        "CORRECTIVE ACTION": "Reduce pump speed or install a gas separator"
+      },
+      {
+        "POSSIBLE CAUSE": "5.3. Gas locked - Severe condition",
+        "CORRECTIVE ACTION": "Shut down and vent gas; reassess operating parameters"
+      },
+      {
+        "POSSIBLE CAUSE": "5.4. Tubing leak",
+        "CORRECTIVE ACTION": "Pull and replace tubing"
+      },
+      {
+        "POSSIBLE CAUSE": "5.5. Broken shaft in equipment",
+        "CORRECTIVE ACTION": "Pull unit for repair"
+      },
+      {
+        "POSSIBLE CAUSE": "6.2. High discharge pressure (e.g., dead head)",
+        "CORRECTIVE ACTION": "Open discharge valve or check for downstream obstruction"
+      },
+      {
+        "POSSIBLE CAUSE": "6.3. Impeller clogged or jammed",
+        "CORRECTIVE ACTION": "Pull unit to inspect and clean impeller"
+      },
+      {
+        "POSSIBLE CAUSE": "6.4. Solids production (sand, silt)",
+        "CORRECTIVE ACTION": "Pull unit, clean, and install a sand filter or shroud"
+      },
+      {
+        "POSSIBLE CAUSE": "6.5. High motor temperature (lack of cooling)",
+        "CORRECTIVE ACTION": "Check fluid flow past motor, reduce run time, or increase flow"
+      },
+      {
+        "POSSIBLE CAUSE": "8.4. High ambient fluid temperature",
+        "CORRECTIVE ACTION": "Adjust VSD parameters to reduce motor load, re-rate motor"
+      },
+      {
+        "POSSIBLE CAUSE": "10.1. Gas slugging",
+        "CORRECTIVE ACTION": "Reduce pump speed, or install gas separator"
+      },
+      {
+        "POSSIBLE CAUSE": "10.2. Frequent cycling (e.g., pump-off)",
+        "CORRECTIVE ACTION": "Implement PID control on VSD to stabilize operation"
+      },
+      {
+        "POSSIBLE CAUSE": "10.3. Cavitation",
+        "CORRECTIVE ACTION": "Check for air leaks in suction line, or insufficient fluid head"
+      },
+      {
+        "POSSIBLE CAUSE": "10.4. VSD control instability",
+        "CORRECTIVE ACTION": "Tune VSD PID control loop or check for faulty components"
+      }
+    ],
+    "NORMAL": [
+      {
+        "POSSIBLE CAUSE": "6.1. High fluid viscosity or specific gravity",
+        "CORRECTIVE ACTION": "Re-evaluate pump design or reduce pump speed"
+      },
+      {
+        "POSSIBLE CAUSE": "6.6. Electrical overload due to VSD issues",
+        "CORRECTIVE ACTION": "Check for VSD power quality issues, add filters"
+      },
+      {
+        "POSSIBLE CAUSE": "6.7. Bearing failure",
+        "CORRECTIVE ACTION": "Pull unit to replace worn bearings"
+      },
+      {
+        "POSSIBLE CAUSE": "6.8. Motor winding failure or short circuit",
+        "CORRECTIVE ACTION": "Pull unit for motor replacement"
+      },
+      {
+        "POSSIBLE CAUSE": "6.9. Corrosion or scale buildup",
+        "CORRECTIVE ACTION": "Pull unit for inspection and chemical/mechanical cleaning"
+      },
+      {
+        "POSSIBLE CAUSE": "6.10. Vented gas pocket",
+        "CORRECTIVE ACTION": "Run system in PID mode to stabilize pressure, or vent gas"
+      },
+      {
+        "POSSIBLE CAUSE": "9.1. Pump operating at higher efficiency point",
+        "CORRECTIVE ACTION": "No action, this is optimal operation"
+      },
+      {
+        "POSSIBLE CAUSE": "9.2. Well pressure increasing",
+        "CORRECTIVE ACTION": "Adjust VSD to maintain optimal flow and pressure"
+      },
+      {
+        "POSSIBLE CAUSE": "9.3. Fluid specific gravity is lower than design",
+        "CORRECTIVE ACTION": "No action, system is operating with less load"
+      }
+    ]
+  }
+}
